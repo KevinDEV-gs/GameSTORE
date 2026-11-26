@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "title": "Minecraft",
+        "genre": "Sandbox",
+        "description": "Explore mundos e construa o que imaginar.",
+        "price": 79.9,
+        "promotion": 0
+    },
+    {
+        "id": 2,
+        "title": "Stardew Valley",
+        "genre": "Simulação",
+        "description": "Construa sua própria fazenda.",
+        "price": 24.99,
+        "promotion": 0
+    },
+    {
+        "id": 3,
+        "title": "Terraria",
+        "genre": "Aventura",
+        "description": "Explore, construa e enfrente monstros.",
+        "price": 32.9,
+        "promotion": 10
+    },
+    {
+        "id": 4,
+        "title": "Hollow Knight",
+        "genre": "Metroidvania",
+        "description": "Explore um reino subterrâneo misterioso.",
+        "price": 46.99,
+        "promotion": 0
+    },
+    {
+        "id": 5,
+        "title": "The Witcher 3",
+        "genre": "RPG",
+        "description": "Uma aventura em um mundo fantástico.",
+        "price": 99.9,
+        "promotion": 25
+    }
+]

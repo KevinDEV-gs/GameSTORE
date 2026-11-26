@@ -1,0 +1,14 @@
+[
+    {
+        "code": "GAME10",
+        "discount": 10,
+        "min_total": 0,
+        "active": true
+    },
+    {
+        "code": "GAME20",
+        "discount": 20,
+        "min_total": 100,
+        "active": true
+    }
+]
